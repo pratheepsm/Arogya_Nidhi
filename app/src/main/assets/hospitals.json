@@ -1,0 +1,227 @@
+[
+  {
+    "id": "blr-01",
+    "name": "Victoria Hospital",
+    "district": "Bengaluru",
+    "address": "K R Market, Bengaluru, Karnataka",
+    "contactNumber": "080-2670-1150",
+    "type": "GOVERNMENT",
+    "schemes": ["pmjay", "arogya-karnataka", "senior-citizen", "disability-assistance"]
+  },
+  {
+    "id": "blr-02",
+    "name": "Bowring and Lady Curzon Hospital",
+    "district": "Bengaluru",
+    "address": "Shivajinagar, Bengaluru, Karnataka",
+    "contactNumber": "080-2559-1325",
+    "type": "GOVERNMENT",
+    "schemes": ["pmjay", "arogya-karnataka", "senior-citizen"]
+  },
+  {
+    "id": "blr-03",
+    "name": "K C General Hospital",
+    "district": "Bengaluru",
+    "address": "Malleshwaram, Bengaluru, Karnataka",
+    "contactNumber": "080-2334-1771",
+    "type": "GOVERNMENT",
+    "schemes": ["arogya-karnataka", "disability-assistance"]
+  },
+  {
+    "id": "blr-04",
+    "name": "BGS Gleneagles Global Hospital",
+    "district": "Bengaluru",
+    "address": "Kengeri, Bengaluru, Karnataka",
+    "contactNumber": "080-2625-5555",
+    "type": "PRIVATE",
+    "schemes": ["pmjay", "arogya-karnataka"]
+  },
+  {
+    "id": "blr-05",
+    "name": "Ramaiah Memorial Hospital",
+    "district": "Bengaluru",
+    "address": "New BEL Road, Bengaluru, Karnataka",
+    "contactNumber": "080-2360-8888",
+    "type": "PRIVATE",
+    "schemes": ["pmjay", "senior-citizen"]
+  },
+  {
+    "id": "mys-01",
+    "name": "K R Hospital",
+    "district": "Mysuru",
+    "address": "Sayyaji Rao Road, Mysuru, Karnataka",
+    "contactNumber": "0821-242-3300",
+    "type": "GOVERNMENT",
+    "schemes": ["pmjay", "arogya-karnataka", "senior-citizen"]
+  },
+  {
+    "id": "mys-02",
+    "name": "Cheluvamba Hospital",
+    "district": "Mysuru",
+    "address": "Irwin Road, Mysuru, Karnataka",
+    "contactNumber": "0821-242-3311",
+    "type": "GOVERNMENT",
+    "schemes": ["arogya-karnataka", "disability-assistance"]
+  },
+  {
+    "id": "mys-03",
+    "name": "JSS Hospital",
+    "district": "Mysuru",
+    "address": "M G Road, Mysuru, Karnataka",
+    "contactNumber": "0821-233-5555",
+    "type": "PRIVATE",
+    "schemes": ["pmjay", "arogya-karnataka", "yeshasvini"]
+  },
+  {
+    "id": "mys-04",
+    "name": "Narayana Multispeciality Hospital",
+    "district": "Mysuru",
+    "address": "Devanur, Mysuru, Karnataka",
+    "contactNumber": "0821-712-2222",
+    "type": "PRIVATE",
+    "schemes": ["pmjay", "yeshasvini"]
+  },
+  {
+    "id": "mys-05",
+    "name": "District Hospital Mysuru",
+    "district": "Mysuru",
+    "address": "Bannimantap, Mysuru, Karnataka",
+    "contactNumber": "0821-249-1800",
+    "type": "GOVERNMENT",
+    "schemes": ["arogya-karnataka", "senior-citizen", "disability-assistance"]
+  },
+  {
+    "id": "mng-01",
+    "name": "Wenlock District Hospital",
+    "district": "Mangaluru",
+    "address": "Hampankatta, Mangaluru, Karnataka",
+    "contactNumber": "0824-242-2011",
+    "type": "GOVERNMENT",
+    "schemes": ["pmjay", "arogya-karnataka", "senior-citizen"]
+  },
+  {
+    "id": "mng-02",
+    "name": "Lady Goschen Hospital",
+    "district": "Mangaluru",
+    "address": "Hampankatta, Mangaluru, Karnataka",
+    "contactNumber": "0824-242-2030",
+    "type": "GOVERNMENT",
+    "schemes": ["arogya-karnataka"]
+  },
+  {
+    "id": "mng-03",
+    "name": "KMC Hospital Attavar",
+    "district": "Mangaluru",
+    "address": "Attavar, Mangaluru, Karnataka",
+    "contactNumber": "0824-244-5858",
+    "type": "PRIVATE",
+    "schemes": ["pmjay", "yeshasvini"]
+  },
+  {
+    "id": "mng-04",
+    "name": "Father Muller Medical College Hospital",
+    "district": "Mangaluru",
+    "address": "Kankanady, Mangaluru, Karnataka",
+    "contactNumber": "0824-223-8000",
+    "type": "PRIVATE",
+    "schemes": ["pmjay", "arogya-karnataka", "yeshasvini"]
+  },
+  {
+    "id": "mng-05",
+    "name": "Government Wenlock Super Specialty Block",
+    "district": "Mangaluru",
+    "address": "Hampankatta, Mangaluru, Karnataka",
+    "contactNumber": "0824-242-2012",
+    "type": "GOVERNMENT",
+    "schemes": ["arogya-karnataka", "disability-assistance"]
+  },
+  {
+    "id": "hub-01",
+    "name": "KIMS Hubballi",
+    "district": "Hubli",
+    "address": "Vidyanagar, Hubli, Karnataka",
+    "contactNumber": "0836-237-0057",
+    "type": "GOVERNMENT",
+    "schemes": ["pmjay", "arogya-karnataka", "senior-citizen", "disability-assistance"]
+  },
+  {
+    "id": "hub-02",
+    "name": "Chitaguppi Hospital",
+    "district": "Hubli",
+    "address": "Dajiban Peth, Hubli, Karnataka",
+    "contactNumber": "0836-226-3400",
+    "type": "GOVERNMENT",
+    "schemes": ["arogya-karnataka", "senior-citizen"]
+  },
+  {
+    "id": "hub-03",
+    "name": "Suchirayu Hospital",
+    "district": "Hubli",
+    "address": "Gokul Road, Hubli, Karnataka",
+    "contactNumber": "0836-247-7777",
+    "type": "PRIVATE",
+    "schemes": ["pmjay", "yeshasvini"]
+  },
+  {
+    "id": "hub-04",
+    "name": "Tatwadarsha Hospital",
+    "district": "Hubli",
+    "address": "Gokul Road, Hubli, Karnataka",
+    "contactNumber": "0836-222-2222",
+    "type": "PRIVATE",
+    "schemes": ["pmjay", "arogya-karnataka"]
+  },
+  {
+    "id": "hub-05",
+    "name": "District Hospital Dharwad-Hubli",
+    "district": "Hubli",
+    "address": "Old Hubli, Karnataka",
+    "contactNumber": "0836-220-1100",
+    "type": "GOVERNMENT",
+    "schemes": ["arogya-karnataka", "disability-assistance"]
+  },
+  {
+    "id": "blg-01",
+    "name": "BIMS District Hospital",
+    "district": "Belagavi",
+    "address": "Dr B R Ambedkar Road, Belagavi, Karnataka",
+    "contactNumber": "0831-242-0173",
+    "type": "GOVERNMENT",
+    "schemes": ["pmjay", "arogya-karnataka", "senior-citizen"]
+  },
+  {
+    "id": "blg-02",
+    "name": "Civil Hospital Belagavi",
+    "district": "Belagavi",
+    "address": "Belagavi Fort Road, Belagavi, Karnataka",
+    "contactNumber": "0831-242-1181",
+    "type": "GOVERNMENT",
+    "schemes": ["arogya-karnataka", "disability-assistance"]
+  },
+  {
+    "id": "blg-03",
+    "name": "KLE Dr Prabhakar Kore Hospital",
+    "district": "Belagavi",
+    "address": "Nehru Nagar, Belagavi, Karnataka",
+    "contactNumber": "0831-247-3777",
+    "type": "PRIVATE",
+    "schemes": ["pmjay", "arogya-karnataka", "yeshasvini"]
+  },
+  {
+    "id": "blg-04",
+    "name": "Lakeview Hospital",
+    "district": "Belagavi",
+    "address": "Club Road, Belagavi, Karnataka",
+    "contactNumber": "0831-240-4040",
+    "type": "PRIVATE",
+    "schemes": ["pmjay", "yeshasvini"]
+  },
+  {
+    "id": "blg-05",
+    "name": "Taluk General Hospital Belagavi",
+    "district": "Belagavi",
+    "address": "Shahapur, Belagavi, Karnataka",
+    "contactNumber": "0831-246-2100",
+    "type": "GOVERNMENT",
+    "schemes": ["arogya-karnataka", "senior-citizen", "disability-assistance"]
+  }
+]

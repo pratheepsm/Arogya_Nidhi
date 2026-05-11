@@ -1,0 +1,137 @@
+[
+  {
+    "id": "pmjay",
+    "name": "Ayushman Bharat PM-JAY",
+    "shortName": "PM-JAY",
+    "description": "A national health protection scheme that supports eligible poor and vulnerable families with cashless hospital care.",
+    "eligibility": "Families with low annual income and BPL or deprivation-based eligibility may qualify. Final approval is verified through official PM-JAY records.",
+    "benefits": [
+      "Cashless treatment at empaneled public and private hospitals.",
+      "Pre-hospitalization and post-hospitalization support for covered packages.",
+      "Useful for major illness, surgery, and inpatient care."
+    ],
+    "coverageAmount": "Up to Rs. 5 lakh per family per year",
+    "applyInstructions": [
+      "Visit the nearest empaneled hospital helpdesk or Common Service Centre.",
+      "Carry Aadhaar, ration card, and BPL or family identity documents.",
+      "Ask the helpdesk to verify the family name in the PM-JAY eligibility list."
+    ],
+    "documents": [
+      "Aadhaar Card",
+      "BPL Card",
+      "Ration Card",
+      "Income Certificate",
+      "Passport Photo"
+    ],
+    "helpline": "14555",
+    "accentColorHex": "#2F80ED"
+  },
+  {
+    "id": "arogya-karnataka",
+    "name": "Arogya Karnataka",
+    "shortName": "AB-ArK",
+    "description": "A Karnataka health assurance program that helps residents access treatment through government and empaneled hospitals.",
+    "eligibility": "Karnataka residents may receive support based on income, ration card category, and hospital referral rules.",
+    "benefits": [
+      "Support for secondary and tertiary healthcare packages.",
+      "Guidance through government hospital referral pathways.",
+      "Helpful for families who need state-level health coverage."
+    ],
+    "coverageAmount": "Package-based state health coverage",
+    "applyInstructions": [
+      "Start at a nearby government hospital or taluk hospital.",
+      "Carry Aadhaar, ration card, and income proof if available.",
+      "Follow referral instructions before visiting a higher center."
+    ],
+    "documents": [
+      "Aadhaar Card",
+      "Ration Card",
+      "Income Certificate",
+      "Residence Proof",
+      "Passport Photo"
+    ],
+    "helpline": "104",
+    "accentColorHex": "#28A745"
+  },
+  {
+    "id": "yeshasvini",
+    "name": "Yeshasvini Scheme",
+    "shortName": "Yeshasvini",
+    "description": "A cooperative health scheme in Karnataka that supports farming and cooperative society families.",
+    "eligibility": "Farmers and eligible cooperative society members can apply through society membership and contribution rules.",
+    "benefits": [
+      "Support for listed surgeries and inpatient care.",
+      "Designed for rural cooperative and farmer households.",
+      "Access through network hospitals as per scheme rules."
+    ],
+    "coverageAmount": "Scheme package coverage for listed treatments",
+    "applyInstructions": [
+      "Contact your cooperative society or local agriculture office.",
+      "Confirm current membership and contribution requirements.",
+      "Carry society membership proof when visiting the hospital helpdesk."
+    ],
+    "documents": [
+      "Aadhaar Card",
+      "Cooperative Society Membership Proof",
+      "Ration Card",
+      "Passport Photo",
+      "Income Certificate"
+    ],
+    "helpline": "104",
+    "accentColorHex": "#FFB020"
+  },
+  {
+    "id": "senior-citizen",
+    "name": "Senior Citizen Health Scheme",
+    "shortName": "Senior Care",
+    "description": "Health support guidance for families with senior citizens who may need priority consultation, insurance support, or age-linked benefits.",
+    "eligibility": "Families with at least one senior citizen can ask local health offices about age-linked health support and concessions.",
+    "benefits": [
+      "Priority guidance for elder health needs.",
+      "May support consultation, medicine guidance, and referral pathways.",
+      "Helps families prepare age proof and identity documents."
+    ],
+    "coverageAmount": "Benefit depends on current senior citizen program rules",
+    "applyInstructions": [
+      "Visit the nearest government hospital helpdesk or district health office.",
+      "Carry Aadhaar and senior citizen age proof.",
+      "Ask about current local benefits and referral options."
+    ],
+    "documents": [
+      "Aadhaar Card",
+      "Senior Citizen ID",
+      "Age Proof",
+      "Ration Card",
+      "Passport Photo"
+    ],
+    "helpline": "14567",
+    "accentColorHex": "#7B61FF"
+  },
+  {
+    "id": "disability-assistance",
+    "name": "Disability Assistance Scheme",
+    "shortName": "Disability Aid",
+    "description": "Guidance for families with a disabled member to prepare certificates and seek medical, assistive, or welfare support.",
+    "eligibility": "Families with a valid disability certificate or disability assessment can approach official welfare and health offices.",
+    "benefits": [
+      "Support for medical referrals and assistive devices where available.",
+      "Helps families prepare disability certificate and identity proof.",
+      "Can connect families to district disability welfare offices."
+    ],
+    "coverageAmount": "Benefit depends on disability category and current rules",
+    "applyInstructions": [
+      "Visit the district disability welfare office or government hospital.",
+      "Carry Aadhaar, disability certificate, and medical records.",
+      "Ask for current assistive device, medical, and pension-linked support."
+    ],
+    "documents": [
+      "Aadhaar Card",
+      "Disability Certificate",
+      "Medical Records",
+      "Ration Card",
+      "Passport Photo"
+    ],
+    "helpline": "104",
+    "accentColorHex": "#00A6A6"
+  }
+]
